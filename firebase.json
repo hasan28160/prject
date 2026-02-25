@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "trackmate-83ef8",
+          "appId": "1:976791677093:android:a7e0c64bc266c2391d454c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "trackmate-83ef8",
+          "configurations": {
+            "android": "1:976791677093:android:a7e0c64bc266c2391d454c",
+            "ios": "1:976791677093:ios:e4e8c8baaa77c4e51d454c",
+            "macos": "1:976791677093:ios:e4e8c8baaa77c4e51d454c",
+            "web": "1:976791677093:web:c3f3653a00cdde181d454c",
+            "windows": "1:976791677093:web:a3e72dfb1fa2a84d1d454c"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-south1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

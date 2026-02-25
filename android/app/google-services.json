@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976791677093",
+    "project_id": "trackmate-83ef8",
+    "storage_bucket": "trackmate-83ef8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976791677093:android:a7e0c64bc266c2391d454c",
+        "android_client_info": {
+          "package_name": "com.example.trackmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJwbrihmrelNi-T7XrIcvqkF6Cdj3uzBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
